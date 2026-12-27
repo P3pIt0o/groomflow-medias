@@ -654,7 +654,7 @@ footer .fwrap{display:grid;gap:18px}footer .fb{display:flex;flex-direction:colum
   (function(){ if(reduce||!matchMedia('(pointer:fine)').matches)return;
     var ty=scrollY, cy=scrollY, on=false, lt=0;
     function step(t){ var dt=Math.min(48,t-(lt||t)); lt=t; cy+=(ty-cy)*(1-Math.exp(-dt/95)); if(Math.abs(ty-cy)<0.5){cy=ty; on=false; lt=0; window.scrollTo(0,cy); return;} window.scrollTo(0,cy); requestAnimationFrame(step); }
-    addEventListener('wheel',function(e){ if(e.ctrlKey||e.defaultPrevented)return; var el=e.target; while(el&&el!==document.body){ var cs=getComputedStyle(el); if(/(auto|scroll)/.test(cs.overflowY)&&el.scrollHeight>el.clientHeight)return; el=el.parentElement; }
+    addEventListener('wheel',function(e){ if(e.ctrlKey||e.defaultPrevented)return; var el=(e.target&&e.target.nodeType===1)?e.target:null; while(el&&el!==document.body&&el!==document.documentElement){ var cs=getComputedStyle(el); if(/(auto|scroll)/.test(cs.overflowY)&&el.scrollHeight>el.clientHeight)return; el=el.parentElement; }
       e.preventDefault(); if(!on){ty=cy=scrollY;} var d=e.deltaMode===1?e.deltaY*32:e.deltaMode===2?e.deltaY*innerHeight:e.deltaY; ty=Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,ty+d)); if(!on){on=true; requestAnimationFrame(step);} },{passive:false});
     addEventListener('scroll',function(){ if(!on){ty=cy=scrollY;} },{passive:true});
   })();
