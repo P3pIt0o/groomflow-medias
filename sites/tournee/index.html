@@ -31,9 +31,9 @@
       <section class="rounded-2xl border border-primary/40 bg-primary/5 p-4 sm:p-5">
         <h2 class="text-sm font-semibold text-primary">Journée en cours · prochain</h2>
         <p class="mt-1 text-5xl font-bold tracking-tight text-foreground">08:30</p>
-        <p class="mt-1 text-xl font-semibold text-foreground">Julien</p>
-        <p class="text-sm text-muted-foreground">Peugeot 3008 · Nettoyage intérieur complet</p>
-        <p class="mt-2 text-base text-foreground">57140 Woippy</p>
+        <p class="mt-1 text-xl font-semibold text-foreground">Sophie</p>
+        <p class="text-sm text-muted-foreground">Renault Clio · Rénovation des optiques</p>
+        <p class="mt-2 text-base text-foreground">57155 Marly</p>
         <div class="mt-4 grid grid-cols-2 gap-2">
           <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold border border-border bg-card text-foreground"><svg class="ico" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>Itinéraire</a>
           <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold border border-border bg-card text-foreground"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler</a>
@@ -79,11 +79,11 @@
 <script>
 var origin={lat:49.1110,lng:6.1880};
 var stops=[
- {id:1,time:"08:30",name:"Julien",veh:"Peugeot 3008",svc:"Nettoyage intérieur complet",city:"57140 Woippy",lat:49.1505,lng:6.1520},
- {id:2,time:"10:30",name:"Sophie",veh:"Renault Clio",svc:"Rénovation des optiques",city:"57155 Marly",lat:49.0640,lng:6.1500},
- {id:3,time:"13:30",name:"Karim",veh:"Volkswagen Golf",svc:"Lavage complet + polissage",city:"57070 Saint-Julien-lès-Metz",lat:49.1335,lng:6.2030},
+ {id:1,time:"08:30",name:"Sophie",veh:"Renault Clio",svc:"Rénovation des optiques",city:"57155 Marly",lat:49.0640,lng:6.1500},
+ {id:2,time:"10:00",name:"Thomas",veh:"BMW Série 1",svc:"Nettoyage intérieur complet",city:"57685 Augny",lat:49.0610,lng:6.1200},
+ {id:3,time:"13:30",name:"Julien",veh:"Peugeot 3008",svc:"Nettoyage intérieur complet",city:"57140 Woippy",lat:49.1505,lng:6.1520},
  {id:4,time:"15:30",name:"Nadia",veh:"Mercedes Classe A",svc:"Intérieur complet + ciel de toit",city:"57950 Montigny-lès-Metz",lat:49.0985,lng:6.1540},
- {id:5,time:"17:30",name:"Thomas",veh:"BMW Série 1",svc:"Nettoyage intérieur complet",city:"57685 Augny",lat:49.0610,lng:6.1200}];
+ {id:5,time:"17:30",name:"Karim",veh:"Volkswagen Golf",svc:"Lavage complet + polissage",city:"57070 Saint-Julien-lès-Metz",lat:49.1335,lng:6.2030}];
 var ul=document.getElementById('timeline');
 var chev='<svg class="ico shrink-0 text-muted-foreground" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>';
 stops.slice(1).forEach(function(a){ul.insertAdjacentHTML('beforeend','<li><a class="flex min-h-14 items-center gap-3 py-2"><span class="w-14 shrink-0 text-base font-semibold tabular-nums text-foreground">'+a.time+'</span><span class="min-w-0 flex-1"><span class="block truncate text-base text-foreground">'+a.name+'</span><span class="block text-sm text-muted-foreground">'+[a.svc,a.veh,a.city].join(' · ')+'</span></span>'+chev+'</a></li>')});
