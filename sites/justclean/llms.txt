@@ -1,0 +1,39 @@
+# JustClean
+
+> Nettoyage et detailing automobile à domicile en Vendée (85), par Juliette, installée à Beaulieu-sous-la-Roche. Intervention chez le client ou sur son lieu de travail, sans frais de déplacement dans un rayon de 25 km (dont La Roche-sur-Yon, Aizenay, Les Achards, Le Poiré-sur-Vie, Venansault, Mouilleron-le-Captif).
+
+- Réservation en ligne : https://www.detailflow.fr/r/justcleandetailing (acompte de 10 %, solde sur place, réservation au moins 24 h à l'avance)
+- Téléphone : 06 23 27 51 32
+- Sur place : une prise de courant ; une arrivée d'eau en plus pour un lavage extérieur
+- Prix « dès » : le prix exact selon le véhicule s'affiche avant de valider
+
+## Tarifs
+- Intérieur basique : dès 65 € (45 min) : https://www.detailflow.fr/r/justcleandetailing?service=57
+- Intérieur Premium : dès 80 € (1 h 30) : https://www.detailflow.fr/r/justcleandetailing?service=129
+- Intérieur Signature : dès 129 € (2 h) : https://www.detailflow.fr/r/justcleandetailing?service=60
+- Extérieur basique : dès 49 € (30 min) : https://www.detailflow.fr/r/justcleandetailing?service=58
+- Extérieur Premium : dès 75 € (1 h) : https://www.detailflow.fr/r/justcleandetailing?service=130
+- Extérieur Signature : dès 119 € (1 h) : https://www.detailflow.fr/r/justcleandetailing?service=61
+- Pack Basique : dès 89 € (1 h) : https://www.detailflow.fr/r/justcleandetailing?service=59
+- Pack Premium : dès 129 € (2 h) : https://www.detailflow.fr/r/justcleandetailing?service=131
+- Pack Signature : dès 199 € (3 h) : https://www.detailflow.fr/r/justcleandetailing?service=68
+- Lustrage : dès 145 € (3 h 30) : https://www.detailflow.fr/r/justcleandetailing?service=95
+- Polissage localisé : dès 80 € (1 h 30) : https://www.detailflow.fr/r/justcleandetailing?service=90
+- Polissage d'un élément : dès 110 € (2 h) : https://www.detailflow.fr/r/justcleandetailing?service=91
+- Polissage complet One Step : dès 279 € (5 h 30) : https://www.detailflow.fr/r/justcleandetailing?service=92
+
+## Pages
+- [Tarifs](https://justclean-apercu.vercel.app/tarifs/)
+- [Nettoyage intérieur de voiture à domicile](https://justclean-apercu.vercel.app/nettoyage-interieur-voiture/)
+- [Lavage extérieur de voiture à domicile](https://justclean-apercu.vercel.app/lavage-exterieur-voiture/)
+- [Lustrage et polissage de carrosserie à domicile](https://justclean-apercu.vercel.app/lustrage-polissage-voiture/)
+- [Nettoyage voiture à domicile, La Roche-sur-Yon](https://justclean-apercu.vercel.app/nettoyage-voiture-domicile-la-roche-sur-yon/)
+- [Nettoyage voiture à domicile, Aizenay](https://justclean-apercu.vercel.app/nettoyage-voiture-domicile-aizenay/)
+- [Nettoyage voiture à domicile, Les Achards](https://justclean-apercu.vercel.app/nettoyage-voiture-domicile-les-achards/)
+
+## Conseils
+- [Combien coûte un nettoyage de voiture à domicile en Vendée ?](https://justclean-apercu.vercel.app/blog/prix-nettoyage-voiture-domicile-vendee/) : Chez JustClean, un nettoyage de voiture à domicile coûte à partir de 49 € pour un lavage extérieur, 65 € pour un intérieur et 89 € pour un pack intérieur et extérieur. Le prix exact dépend du véhicule et s'affiche avant de valider la réservation.
+- [Lustrage ou polissage : quelle différence pour votre voiture ?](https://justclean-apercu.vercel.app/blog/lustrage-ou-polissage/) : Le lustrage ravive la brillance d'une peinture et atténue les défauts superficiels. Le polissage corrige plus en profondeur les micro-rayures et traces de lavage, sur une zone, un élément ou toute la carrosserie. Une rayure qui a traversé le vernis peut rester visible.
+- [Le lavage en deux seaux, ou comment laver sans rayer](https://justclean-apercu.vercel.app/blog/lavage-a-la-main-deux-seaux/) : La méthode des deux seaux consiste à utiliser un seau d'eau savonneuse et un seau de rinçage pour le gant, afin de ne pas remettre les grains de saleté sur la carrosserie. Elle limite les micro-rayures que laissent les brosses et les éponges sales.
+- [Nettoyer sa voiture avant de la vendre : ce qui compte vraiment](https://justclean-apercu.vercel.app/blog/nettoyer-sa-voiture-avant-de-la-vendre/) : Avant de vendre une voiture, il faut surtout soigner ce que l'acheteur voit et sent en premier : les photos de l'annonce, l'habitacle (sièges, tapis, odeurs), les vitres, les jantes et la brillance de la carrosserie.
+- [Poils de chien dans la voiture : comment s'en débarrasser](https://justclean-apercu.vercel.app/blog/enlever-poils-de-chien-voiture/) : Les poils de chien s'accrochent dans les fibres des sièges et des moquettes : l'aspirateur seul en laisse beaucoup. Il faut d'abord les décoller (gant en caoutchouc, brosse adaptée), puis aspirer, et shampouiner si les tissus gardent l'odeur.
