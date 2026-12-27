@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark geist_bdfde10c-module__w8rb_W__variable geist_mono_31187869-module__YeGXRW__variable">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aujourd'hui · KRZ Detailling</title>
+<link rel="stylesheet" href="https://www.detailflow.fr/_next/static/chunks/00y1k~240m5rh.css?dpl=dpl_3HVzLgn5S2ZFcC62cyAsHdgHL7yk">
+<link rel="stylesheet" href="https://www.detailflow.fr/_next/static/chunks/0d~27z0j~3obe.css?dpl=dpl_3HVzLgn5S2ZFcC62cyAsHdgHL7yk">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>.ico{width:20px;height:20px;display:inline-block;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ico4{width:16px;height:16px}.ico7{width:28px;height:28px}</style>
+</head>
+<body class="bg-background font-sans antialiased">
+<div class="group/shell min-h-screen pb-24">
+  <header class="sticky top-0 z-30 flex items-center gap-3 border-b border-border bg-background/95 px-4 py-3 backdrop-blur sm:px-6">
+    <div class="min-w-0 flex-1"><p class="truncate text-sm font-semibold text-foreground sm:text-base">KRZ Detailling</p></div>
+  </header>
+  <main class="px-4 py-5 sm:px-6">
+  <div data-today-home class="mx-auto max-w-5xl">
+    <header class="flex items-start justify-between gap-4">
+      <div class="min-w-0">
+        <h1 class="text-2xl font-bold tracking-tight text-foreground text-balance">Bonjour</h1>
+        <p class="mt-1 text-sm text-muted-foreground">Mardi 5 janvier</p>
+      </div>
+      <div class="flex shrink-0 items-start gap-3"><div class="text-right">
+        <p class="text-2xl font-bold tabular-nums text-foreground">530,00 €</p>
+        <p class="text-sm text-muted-foreground">prévus aujourd'hui</p>
+      </div></div>
+    </header>
+    <div class="mt-5 grid grid-cols-1 gap-7">
+      <section class="rounded-2xl border border-primary/40 bg-primary/5 p-4 sm:p-5">
+        <h2 class="text-sm font-semibold text-primary">Journée en cours · prochain</h2>
+        <p class="mt-1 text-5xl font-bold tracking-tight text-foreground">08:30</p>
+        <p class="mt-1 text-xl font-semibold text-foreground">Julien</p>
+        <p class="text-sm text-muted-foreground">Peugeot 3008 · Nettoyage intérieur complet</p>
+        <p class="mt-2 text-base text-foreground">57140 Woippy</p>
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold border border-border bg-card text-foreground"><svg class="ico" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>Itinéraire</a>
+          <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold border border-border bg-card text-foreground"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler</a>
+          <a class="col-span-2 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold bg-primary text-primary-foreground">Voir la réservation</a>
+        </div>
+        <div class="mt-3 border-t border-border"><ul id="timeline" class="flex flex-col divide-y divide-border"></ul></div>
+      </section>
+      <section class="rounded-2xl border border-border bg-card p-4">
+        <dl class="grid grid-cols-3 gap-2 text-center">
+          <div class="flex min-w-0 flex-col"><dt class="order-2 text-sm text-muted-foreground">véhicules</dt><dd class="order-1 text-base font-bold tabular-nums text-foreground">5</dd></div>
+          <div class="flex min-w-0 flex-col"><dt class="order-2 text-sm text-muted-foreground">prévus</dt><dd class="order-1 text-base font-bold tabular-nums text-foreground">530 €</dd></div>
+          <div class="flex min-w-0 flex-col"><dt class="order-2 text-sm text-muted-foreground">sur la route</dt><dd id="route" class="order-1 text-base font-bold tabular-nums text-foreground">…</dd></div>
+        </dl>
+      </section>
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-5">
+        <div class="relative"><div id="map" class="z-0 w-full overflow-hidden rounded-xl bg-muted h-60"></div></div>
+        <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold border border-border bg-card text-foreground mt-3 w-full"><svg class="ico" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>Voir la carte complète</a>
+        <p id="note" class="mt-2 text-sm text-muted-foreground"></p>
+      </section>
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-5">
+        <h2 class="text-base font-semibold text-foreground">Tournée du jour</h2>
+        <p class="text-sm text-muted-foreground">Pour qu'un proche sache où vous êtes. Heures, prénoms, véhicules et villes.</p>
+        <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-base font-semibold bg-primary text-primary-foreground mt-3 w-full"><svg class="ico" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>Envoyer ma tournée à un proche</a>
+      </section>
+    </div>
+  </div>
+  </main>
+  <nav class="fixed inset-x-0 bottom-0 z-40 flex items-stretch border-t border-border bg-card/95 backdrop-blur">
+    <div class="flex min-w-0 flex-1">
+      <a class="flex min-h-14 min-w-0 flex-1 basis-auto flex-col items-center justify-center gap-0.5 py-1.5 text-sm font-medium text-primary"><svg class="ico" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span class="max-w-full truncate px-0.5">Aujourd'hui</span></a>
+      <a class="flex min-h-14 min-w-0 flex-1 basis-auto flex-col items-center justify-center gap-0.5 py-1.5 text-sm font-medium text-muted-foreground"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span class="max-w-full truncate px-0.5">Agenda</span></a>
+    </div>
+    <div class="flex w-[72px] shrink-0 items-start justify-center">
+      <span class="-mt-5 flex size-13 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg"><svg class="ico ico7" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+    </div>
+    <div class="flex min-w-0 flex-1">
+      <a class="flex min-h-14 min-w-0 flex-1 basis-auto flex-col items-center justify-center gap-0.5 py-1.5 text-sm font-medium text-muted-foreground"><svg class="ico" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span class="max-w-full truncate px-0.5">Clients</span></a>
+      <a class="flex min-h-14 min-w-0 flex-1 basis-auto flex-col items-center justify-center gap-0.5 py-1.5 text-sm font-medium text-muted-foreground"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span class="max-w-full truncate px-0.5">Plus</span></a>
+    </div>
+  </nav>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var origin={lat:49.1110,lng:6.1880};
+var stops=[
+ {id:1,time:"08:30",name:"Julien",veh:"Peugeot 3008",svc:"Nettoyage intérieur complet",city:"57140 Woippy",lat:49.1505,lng:6.1520},
+ {id:2,time:"10:30",name:"Sophie",veh:"Renault Clio",svc:"Rénovation des optiques",city:"57155 Marly",lat:49.0640,lng:6.1500},
+ {id:3,time:"13:30",name:"Karim",veh:"Volkswagen Golf",svc:"Lavage complet + polissage",city:"57070 Saint-Julien-lès-Metz",lat:49.1335,lng:6.2030},
+ {id:4,time:"15:30",name:"Nadia",veh:"Mercedes Classe A",svc:"Intérieur complet + ciel de toit",city:"57950 Montigny-lès-Metz",lat:49.0985,lng:6.1540},
+ {id:5,time:"17:30",name:"Thomas",veh:"BMW Série 1",svc:"Nettoyage intérieur complet",city:"57685 Augny",lat:49.0610,lng:6.1200}];
+var ul=document.getElementById('timeline');
+var chev='<svg class="ico shrink-0 text-muted-foreground" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>';
+stops.slice(1).forEach(function(a){ul.insertAdjacentHTML('beforeend','<li><a class="flex min-h-14 items-center gap-3 py-2"><span class="w-14 shrink-0 text-base font-semibold tabular-nums text-foreground">'+a.time+'</span><span class="min-w-0 flex-1"><span class="block truncate text-base text-foreground">'+a.name+'</span><span class="block text-sm text-muted-foreground">'+[a.svc,a.veh,a.city].join(' · ')+'</span></span>'+chev+'</a></li>')});
+function hav(a,b){var R=6371,t=Math.PI/180,dl=(b.lat-a.lat)*t,dg=(b.lng-a.lng)*t,x=Math.sin(dl/2)**2+Math.cos(a.lat*t)*Math.cos(b.lat*t)*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))}
+function path(o){var k=hav(origin,o[0]);for(var i=1;i<o.length;i++)k+=hav(o[i-1],o[i]);return k+hav(o[o.length-1],origin)}
+function perms(a){if(a.length<2)return[a];var r=[];a.forEach(function(x,i){perms(a.slice(0,i).concat(a.slice(i+1))).forEach(function(p){r.push([x].concat(p))})});return r}
+var byTime=path(stops),best=stops,bk=byTime;perms(stops).forEach(function(p){var k=path(p);if(k<bk-1e-9){bk=k;best=p}});
+var saved=Math.max(0,Math.round((byTime-bk)*1.3));
+document.getElementById('note').textContent='Ordre proposé : '+best.map(function(s){return s.id}).join(' puis ')+(saved>=1?' (environ '+saved+' km de moins)':'')+'. Vos horaires ne changent pas.';
+function dur(m){if(m<60)return m+' min';var h=Math.floor(m/60),r=m%60;return r?h+' h '+String(r).padStart(2,'0'):h+' h'}
+var pts=[origin].concat(best).concat([origin]);
+fetch('https://router.project-osrm.org/route/v1/driving/'+pts.map(function(p){return p.lng.toFixed(5)+','+p.lat.toFixed(5)}).join(';')+'?overview=full&geometries=geojson').then(function(r){return r.json()}).then(function(j){var r=j.routes[0];document.getElementById('route').textContent=Math.round(r.distance/1000)+' km · '+dur(Math.round(r.duration/60));window._geo=r.geometry;drawRoute()}).catch(function(){document.getElementById('route').textContent='environ '+Math.round(bk*1.3)+' km · '+dur(Math.round(bk*1.3/40*60))});
+var m=L.map('map',{zoomControl:true,attributionControl:true});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+L.circleMarker([origin.lat,origin.lng],{radius:7,color:'#171c28',weight:4,fillColor:'#fff',fillOpacity:1}).bindTooltip('Départ').addTo(m);
+var all=[[origin.lat,origin.lng]];
+stops.forEach(function(s){L.marker([s.lat,s.lng],{icon:L.divIcon({html:'<span style="position:relative;display:flex;width:38px;height:38px;border-radius:50%;background:#171c28;color:#fff;align-items:center;justify-content:center;font:700 13px system-ui;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)"><span style="position:relative">'+s.id+' '+s.name[0]+'</span></span>',className:'',iconSize:[38,38],iconAnchor:[19,19]})}).addTo(m);all.push([s.lat,s.lng])});
+m.fitBounds(all,{padding:[28,28]});
+function drawRoute(){}
+</script>
+</body>
+</html>
